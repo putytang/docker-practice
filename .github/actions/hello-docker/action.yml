@@ -1,0 +1,4 @@
+name: "Hello Node Action"
+runs:
+  using: "docker"
+  image: "Dockerfile"
